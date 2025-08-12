@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pranjal Kumar — Portfolio</title>
+  <meta name="description" content="Pranjal Kumar — B.Tech CSE @ NIT Jamshedpur | Backend & DSA Enthusiast" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b1220; --card:#0f1724; --muted:#9aa9bf; --accent:#06b6d4; --glass:rgba(255,255,255,0.03);
+      --maxw:980px;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,Arial;background:linear-gradient(180deg,#061226 0%,#07182a 100%);color:#e6eef6;line-height:1.45}
+    .wrap{max-width:var(--maxw);margin:22px auto;padding:18px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .avatar{width:68px;height:68px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px}
+    h1{margin:0;font-size:20px}
+    .subtitle{color:var(--muted);margin-top:6px;font-size:14px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); padding:16px;border-radius:12px;margin-top:18px;box-shadow:0 6px 20px rgba(2,6,23,0.6)}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:18px}
+    @media (max-width:880px){.grid{grid-template-columns:1fr}}
+    .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+    .pill{background:var(--glass);padding:6px 10px;border-radius:999px;font-size:13px;color:var(--muted)}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:12px}
+    @media (max-width:640px){.projects{grid-template-columns:1fr}}
+    .proj{padding:12px;border-radius:10px;background:rgba(255,255,255,0.01)}
+    .proj h4{margin:0 0 6px 0;font-size:16px}
+    .muted{color:var(--muted);font-size:14px}
+    a.btn{display:inline-block;padding:8px 12px;border-radius:8px;background:var(--accent);color:#042027;text-decoration:none;font-weight:600}
+    .small{font-size:13px;color:var(--muted)}
+    footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13px}
+    .quick{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+    .label{font-weight:600;color:#cfeff6}
+    .meta-row{display:flex;justify-content:space-between;gap:10px;align-items:center}
+    .resume-box{border:1px dashed rgba(255,255,255,0.04);padding:10px;border-radius:8px;text-align:center}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="avatar">PK</div>
+        <div>
+          <h1>Pranjal Kumar</h1>
+          <div class="subtitle">B.Tech CSE @ NIT Jamshedpur · Backend & DSA Enthusiast · Batch 2026</div>
+        </div>
+      </div>
+      <div style="text-align:right">
+        <div class="label">Preferred: Backend Engineer</div>
+        <div class="small" style="margin-top:6px">Location: Bangalore · Internship: 6M + PPO</div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main>
+        <section class="card">
+          <div class="meta-row">
+            <div>
+              <strong>About</strong>
+              <div class="muted" style="margin-top:8px">Passionate Computer Science student focused on backend systems and algorithmic problem solving. Built multiple C++ projects and completed an internship at Tata Motors (May–Jul 2025).</div>
+            </div>
+            <div style="text-align:right">
+              <div class="small">CGPA: <strong>5.76</strong></div>
+              <div class="small">12th: 71.3% · 10th: 71.6%</div>
+            </div>
+          </div>
+
+          <div style="margin-top:12px">
+            <strong>Skills</strong>
+            <div class="skills">
+              <div class="pill">C++</div>
+              <div class="pill">Data Structures & Algorithms</div>
+              <div class="pill">SQL</div>
+              <div class="pill">DBMS</div>
+              <div class="pill">OOP</div>
+            </div>
+          </div>
+
+          <div style="margin-top:14px">
+            <strong>Selected Projects (Real-world oriented)</strong>
+            <div class="projects">
+              <div class="proj">
+                <h4>Student Record Management System</h4>
+                <div class="muted">C++ | Lightweight file-based student database for storing & retrieving academic records.</div>
+                <div style="margin-top:8px"><a class="small" href="https://drive.google.com/file/d/1xdcbN3kZiU3guh1QCGLAGicjXlEzVHUH/view" target="_blank">View Project</a></div>
+              </div>
+
+              <div class="proj">
+                <h4>Expense Tracker</h4>
+                <div class="muted">C++ | Logs and categorizes personal expenses and generates summary reports.</div>
+                <div style="margin-top:8px"><a class="small" href="https://drive.google.com/file/d/1dj5d0OiOEA-ucUcKy4htC6yFelY4fkHW/view" target="_blank">View Project</a></div>
+              </div>
+
+              <div class="proj">
+                <h4>DSA Tracker</h4>
+                <div class="muted">C++ | Utility to track daily coding practice and progress for interview preparation.</div>
+                <div style="margin-top:8px"><a class="small" href="https://drive.google.com/file/d/1qPqJyup4gNYR8vnFz7BoLQmPIGoFW5C5/view" target="_blank">View Project</a></div>
+              </div>
+
+              <div class="proj">
+                <h4>Quiz & Tic Tac Toe Games</h4>
+                <div class="muted">C++ console apps demonstrating game logic, state management & input handling.</div>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top:14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+            <a class="btn" href="https://github.com/pranjalkumar123" target="_blank">GitHub</a>
+            <a id="resumeBtn" class="btn" style="background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)" target="_blank">Resume (PDF)</a>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top:14px">
+          <strong>Internship</strong>
+          <div class="muted" style="margin-top:8px">Tata Motors, Jamshedpur (May 2025 – July 2025) — Collaborated in a project team, assisted in documentation and processes. Certificate of appreciation received.</div>
+
+          <div style="margin-top:12px">
+            <strong>Why consider me?</strong>
+            <div class="muted" style="margin-top:8px">I solve problems with a practical mindset and adapt quickly to constraints (many projects were built on mobile). I enjoy backend challenges and continuous learning.</div>
+          </div>
+        </section>
+      </main>
+
+      <aside>
+        <div class="card">
+          <div class="resume-box">
+            <strong>Pranjal Kumar</strong>
+            <div class="small" style="margin-top:6px">B.Tech CSE · NIT Jamshedpur · Batch 2026</div>
+            <div style="margin-top:8px" class="small">Email: 2022ugcs121@nitjsr.ac.in</div>
+            <div class="small">Phone: +91 81026 51291</div>
+            <div style="margin-top:8px" class="small"><a href="https://github.com/pranjalkumar123" target="_blank">github.com/pranjalkumar123</a></div>
+          </div>
+
+          <div style="margin-top:12px" class="card">
+            <strong>Preferences</strong>
+            <div class="small" style="margin-top:8px">Role: Backend (1st) · Frontend (2nd)</div>
+            <div class="small">Job Location: Bangalore</div>
+          </div>
+
+          <div style="margin-top:12px;text-align:center;">
+            <div class="small">CGPA: <strong>5.76</strong></div>
+            <div class="small">12th: 71.3% · 10th: 71.6%</div>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      <div class="small">Built for quick recruiter review • Update content before applying • Made with ❤️</div>
+    </footer>
+  </div>
+
+<script>
+  // Replace this string with your public resume link (Google Drive 'anyone with link' share)
+  const RESUME_LINK = "PASTE_YOUR_RESUME_LINK_HERE";
+
+  // Set resume button link
+  const resumeBtn = document.getElementById('resumeBtn');
+  if (RESUME_LINK && RESUME_LINK !== "PASTE_YOUR_RESUME_LINK_HERE") {
+    resumeBtn.setAttribute('href', RESUME_LINK);
+    resumeBtn.innerText = "Resume (PDF)";
+  } else {
+    resumeBtn.setAttribute('href', 'mailto:2022ugcs121@nitjsr.ac.in');
+    resumeBtn.innerText = "Email to request resume";
+  }
+</script>
+</body>
+</html>
